@@ -1,13 +1,94 @@
-# 💫 About Me:
-I'm a B.Tech student specializing in Artificial Intelligence, with a strong interest in building practical AI systems that solve real-world problems. My interests lie in machine learning, audio intelligence, retrieval-augmented generation (RAG), backend development, and applied AI. I enjoy taking projects from idea to deployment while continuously improving my software engineering and machine learning skills.<br><br>Currently, I'm building an AI-powered lecture assistant that transcribes lectures, indexes them for semantic search, and answers questions using retrieval-augmented generation. Through my projects, I aim to understand the principles behind intelligent systems rather than simply using existing tools.<br><br>Outside of technology, I enjoy listening to music, staying active, and exploring thoughtful product design. I appreciate products that combine strong engineering with intuitive user experiences, and I'm always looking for opportunities to learn, build, and collaborate on meaningful projects.
+<h1 align="center">Hey there, I'm Mahit 👋</h1>
 
+<p align="center">
+  <b>B.Tech Artificial Intelligence Undergrad (3rd Year) · Building Applied ML, Audio AI & Verifiable LLM Systems</b>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mahit_dc) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mahit-daswani-chanchlani-563a6626b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mahitdaswani@gmail.com) 
+<p align="center">
+  <a href="https://linkedin.com/in/mahit-daswani-chanchlani-563a6626b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:mahitdaswani@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://instagram.com/mahit_dc"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+</p>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=mahitdc&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=mahitdc&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mahitdc&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+---
+
+### 🧑‍💻 About Me
+
+I'm a 6th-semester B.Tech student specializing in **Artificial Intelligence**, focused on taking ML and LLM ideas from notebooks to working, testable systems. I care about understanding what's happening under the hood, whether that's designing physics-aware verification gates for LLM outputs, extracting 100+ DSP features to catch AI-generated music, or building local speech-to-RAG pipelines.
+
+* 🔭 **Currently working on:** [**ProvMat-Verify**](https://github.com/mahitdc/provmat-verify): a multi-database, polymorph-aware verification pipeline for LLM material-property claims.
+* 🎧 **Previously built:** [**AI vs. Human Music Detection**](https://ai-vs-human-music-detection.streamlit.app/) (live Streamlit app) and [**Lecture RAG System**](https://github.com/mahitdc/lecture-rag-system) (Faster-Whisper + FAISS + Gemini).
+* 🌱 **Exploring:** Production ML deployment, backend APIs, and deeper evaluation/reliability tooling for LLMs.
+* 🤝 **Looking for:** **AI/ML or Software Engineering internships** and meaningful open-source or research collaborations.
+* ⚡ **Outside code:** Music, staying active, and obsessing over clean product design.
+
+---
+
+### 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔬 <a href="https://github.com/mahitdc/provmat-verify">ProvMat-Verify</a></h4>
+      <p>Deterministic 5-stage, 6-gate verification pipeline for LLM-generated material-property claims across Materials Project & JARVIS-DFT. Evaluated on a 1,156-claim benchmark with 0% chemical-system leakage and 36 unit tests.</p>
+      <code>Python</code> <code>pymatgen</code> <code>pytest</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎵 <a href="https://github.com/mahitdc/AI-vs-Human-Music-Detection">AI vs. Human Music Detection</a></h4>
+      <p>Detects AI-generated vs. human music using 104 DSP features and a <code>LR+XGB+GB</code> voting ensemble across 5-second audio chunks (<b>93.9%</b> test accuracy, <b>0.987</b> ROC-AUC).<br/><a href="https://ai-vs-human-music-detection.streamlit.app/"><b>▶ Try the Live Streamlit App</b></a></p>
+      <code>XGBoost</code> <code>librosa</code> <code>Streamlit</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎙️ <a href="https://github.com/mahitdc/lecture-rag-system">Lecture RAG System</a></h4>
+      <p>Transcribes lecture audio locally with Faster-Whisper, indexes transcripts into per-lecture FAISS vector stores, and routes queries through a 4-way intent classifier to Google Gemini.</p>
+      <code>Faster-Whisper</code> <code>FAISS</code> <code>LangChain</code> <code>Gemini</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🛡️ <a href="https://github.com/mahitdc/pharma-defender">Pharma Defender</a></h4>
+      <p>Interactive HTML5 Canvas arcade & educational game built and deployed for a live college event.</p>
+      <code>HTML5 Canvas</code> <code>JavaScript</code> <code>CSS</code>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+</p>
+
+**ML, Audio & LLM Tooling**
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logo=xgboost&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+</p>
+
+**Apps, Databases & Tools**
+<p>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+---
+
+### 📬 Where to Reach Me
+
+* **Email:** [mahitdaswani@gmail.com](mailto:mahitdaswani@gmail.com) *(best for internships, project collaborations, or technical chats)*
+* **LinkedIn:** [linkedin.com/in/mahit-daswani-chanchlani-563a6626b](https://linkedin.com/in/mahit-daswani-chanchlani-563a6626b)
+* **Instagram:** [@mahit_dc](https://instagram.com/mahit_dc)
