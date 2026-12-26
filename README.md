@@ -1,4 +1,4 @@
-<h1 align="center">Hey there, I'm Mahit 👋</h1>
+<h1 align="center">Hey there, I'm Mahit</h1>
 
 <p align="center">
   <b>B.Tech Artificial Intelligence Undergrad (3rd Year) · Building Applied ML, Audio AI & Verifiable LLM Systems</b>
@@ -12,15 +12,15 @@
 
 ---
 
-### 🧑‍💻 About Me
+### About Me
 
 I'm a 6th-semester B.Tech student specializing in **Artificial Intelligence**, focused on taking ML and LLM ideas from notebooks to working, testable systems. I care about understanding what's happening under the hood, whether that's designing physics-aware verification gates for LLM outputs, extracting 100+ DSP features to catch AI-generated music, or building local speech-to-RAG pipelines.
 
-* 🔭 **Currently working on:** [**ProvMat-Verify**](https://github.com/mahitdc/provmat-verify): a multi-database, polymorph-aware verification pipeline for LLM material-property claims.
-* 🎧 **Previously built:** [**AI vs. Human Music Detection**](https://ai-vs-human-music-detection.streamlit.app/) (live Streamlit app) and [**Lecture RAG System**](https://github.com/mahitdc/lecture-rag-system) (Faster-Whisper + FAISS + Gemini).
-* 🌱 **Exploring:** Production ML deployment, backend APIs, and deeper evaluation/reliability tooling for LLMs.
-* 🤝 **Looking for:** **AI/ML or Software Engineering internships** and meaningful open-source or research collaborations.
-* ⚡ **Outside code:** Music, staying active, and obsessing over clean product design.
+* **Currently working on:** [**ProvMat-Verify**](https://github.com/mahitdc/provmat-verify): a multi-database, polymorph-aware verification pipeline for LLM material-property claims.
+* **Previously built:** [**AI vs. Human Music Detection**](https://ai-vs-human-music-detection.streamlit.app/) (live Streamlit app) and [**Lecture RAG System**](https://github.com/mahitdc/lecture-rag-system) (Faster-Whisper + FAISS + Gemini).
+* **Exploring:** Production ML deployment, backend APIs, and deeper evaluation/reliability tooling for LLMs.
+* **Looking for:** **AI/ML or Software Engineering internships** and meaningful open-source or research collaborations.
+* **Outside code:** Music, staying active, and obsessing over clean product design.
 
 ---
 
