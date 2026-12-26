@@ -46,9 +46,9 @@ I'm a 6th-semester B.Tech student specializing in **Artificial Intelligence**, f
       <code>Faster-Whisper</code> <code>FAISS</code> <code>LangChain</code> <code>Gemini</code>
     </td>
     <td width="50%" valign="top">
-      <h4>🛡️ <a href="https://github.com/mahitdc/pharma-defender">Pharma Defender</a></h4>
-      <p>Interactive HTML5 Canvas arcade & educational game built and deployed for a live college event.</p>
-      <code>HTML5 Canvas</code> <code>JavaScript</code> <code>CSS</code>
+      <h4>🩺 <a href="https://github.com/mahitdc/DermaTrace">DermaTrace</a></h4>
+      <p>Android skin lesion analysis and tracking app combining on-device ML inference, Ollama, and Firebase.</p>
+      <code>Android</code> <code>On-Device ML</code> <code>Ollama</code> <code>Firebase</code>
     </td>
   </tr>
 </table>
