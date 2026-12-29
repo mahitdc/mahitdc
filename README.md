@@ -90,4 +90,3 @@ I'm a 6th-semester B.Tech student specializing in **Artificial Intelligence**, f
 
 * **Email:** [mahitdaswani@gmail.com](mailto:mahitdaswani@gmail.com) *(best for internships, project collaborations, or technical chats)*
 * **LinkedIn:** [linkedin.com/in/mahit-daswani-chanchlani-563a6626b](https://linkedin.com/in/mahit-daswani-chanchlani-563a6626b)
-* **Instagram:** [@mahit_dc](https://instagram.com/mahit_dc)
